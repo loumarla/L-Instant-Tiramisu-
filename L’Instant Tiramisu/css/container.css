@@ -1,0 +1,26 @@
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #d0dcf7;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+@media (max-width: 1000px) {
+    .container {
+        width: 95%;
+    }
+}
+@media (max-width: 720px) {
+    .container {
+        width: 95%;
+    }
+}
+@media (max-width: 100px) {
+    .container {
+        width: 95%;
+    }
+} 

@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Luxurious+Roman&display=swap");
+@import url("container.css");
+@import url("pictures.css");
+@import url("btn-yellow.css"); 
+@import url("banner.css");
+@import url("card.css");
+
+body {
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    background-color: #7da5fa;
+    margin: 0px;
+    align-items: center;                                                    
+}
+
+
+h1, h2, h3 {
+    font-family: 'Luxurious Roman', serif;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+}
